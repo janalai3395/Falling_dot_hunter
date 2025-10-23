@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>Falling Dot Hunter - Stage 1</title>
+  <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+
+  <div id="top-ui">
+    <div id="info">
+      <div>점수: <span id="score">0</span></div>
+      <div>남은시간: <span id="time">180</span>초</div>
+    </div>
+    <div id="bossHPBar"><div id="bossHPFill"></div></div>
+  </div>
+
+  <canvas id="gameCanvas" width="600" height="600"></canvas>
+
+  <div id="startScreen">
+    <h1>Falling Dot Hunter</h1>
+    <button id="startBtn">게임 시작</button>
+    <button id="infoBtn">게임 설명</button>
+    <p id="infoText" style="margin-top:10px;">
+    화면의 원을 클릭하여 점수를 얻고, 보스를 물리치세요!<br>
+    180초 안에 가능한 한 높은 점수를 획득하세요.<br>
+    일시정지: P 키
+    </p>
+  </div>
+
+  <div id="pauseText">PAUSED</div>
+  <div id="stageClear">STAGE CLEAR!</div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
